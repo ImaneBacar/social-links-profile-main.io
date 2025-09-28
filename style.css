@@ -1,0 +1,82 @@
+@font-face {
+    font-family: "Inter";
+    src: url(/assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+    font-weight: 0, 300, 400, 600, 700, 800;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: "Inter";
+}
+
+.container {
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 12%);
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: 800px
+}
+
+.profil {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 5px;
+}
+
+.avatarimg {
+    border-radius: 150px;
+    width: 100px;
+    height: 100px;
+}
+
+.localisation {
+    margin: 8px;
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+}
+
+.description {
+    padding-bottom: 15px;
+    font-size: 14px;
+    font-weight: 0;
+}
+
+.lists_items {
+    list-style: none;
+}
+
+.lists_items a {
+    display: block;
+    margin: 15px;
+    text-decoration: none;
+    padding: 10px;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 8px;
+    font-weight: 600;
+    width: 20em;
+    text-align: center;
+    font-size: 14px;
+    transition: 0.5s;
+
+}
+
+.lists_items a:hover {
+    background: hsl(75, 94%, 57%);
+    color: black;
+
+}
