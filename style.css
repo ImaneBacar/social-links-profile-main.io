@@ -1,23 +1,25 @@
 @font-face {
     font-family: "Inter";
     src: url(/assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
-    font-weight: 0, 300, 400, 600, 700, 800;
+    font-weight: 100 900;
+    font-style: normal;
 }
 
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
     color: white;
     font-family: "Inter";
 }
 
 .container {
-    background-color: black;
-    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background-color: hsl(0, 0%, 8%);
+    height: 100vh;
 }
 
 .card {
@@ -26,38 +28,52 @@
     align-items: center;
     flex-direction: column;
     background-color: hsl(0, 0%, 12%);
-    padding: 20px;
+    padding: 35px;
     border-radius: 8px;
-    font-weight: 800px
 }
 
 .profil {
     display: flex;
+    justify-content: center;
+    align-items: center;
     align-items: center;
     flex-direction: column;
-    padding: 5px;
+}
+
+.nom {
+    font-weight: 400;
 }
 
 .avatarimg {
-    border-radius: 150px;
-    width: 100px;
-    height: 100px;
+    margin-bottom: 25px;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    transition: color 0.5s ease;
+
+}
+
+.avatarimg:hover {
+    border: 1px solid hsl(75, 94%, 57%);
 }
 
 .localisation {
     margin: 8px;
     color: hsl(75, 94%, 57%);
     font-size: 14px;
+    font-weight: 450;
 }
 
 .description {
-    padding-bottom: 15px;
-    font-size: 14px;
-    font-weight: 0;
+    padding: 10px 0;
+    font-size: 13px;
+    font-weight: 200;
+    text-align: center;
 }
 
 .lists_items {
     list-style: none;
+    padding: 0;
 }
 
 .lists_items a {
@@ -67,16 +83,22 @@
     padding: 10px;
     background-color: hsl(0, 0%, 20%);
     border-radius: 8px;
-    font-weight: 600;
+    font-weight: 550;
     width: 20em;
     text-align: center;
     font-size: 14px;
-    transition: 0.5s;
-
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .lists_items a:hover {
     background: hsl(75, 94%, 57%);
     color: black;
+    /*     box-shadow: 4px 3px 2px 1px white;
+ */
+}
 
+@media screen and (min-width: 375px) {
+    .card {
+        width: 330px;
+    }
 }
